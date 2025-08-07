@@ -1,0 +1,15 @@
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\bin\Debug\net5.0\Day04part02.exe
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\bin\Debug\net5.0\Day04part02.deps.json
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\bin\Debug\net5.0\Day04part02.runtimeconfig.json
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\bin\Debug\net5.0\Day04part02.runtimeconfig.dev.json
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\bin\Debug\net5.0\Day04part02.dll
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\bin\Debug\net5.0\Day04part02.pdb
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\obj\Debug\net5.0\Day04part02.GeneratedMSBuildEditorConfig.editorconfig
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\obj\Debug\net5.0\Day04part02.AssemblyInfoInputs.cache
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\obj\Debug\net5.0\Day04part02.AssemblyInfo.cs
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\obj\Debug\net5.0\Day04part02.csproj.CoreCompileInputs.cache
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\obj\Debug\net5.0\Day04part02.dll
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\obj\Debug\net5.0\refint\Day04part02.dll
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\obj\Debug\net5.0\Day04part02.pdb
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\obj\Debug\net5.0\Day04part02.genruntimeconfig.cache
+D:\MohamedEmadMohamed\Day04part02Solution\Day04part02\obj\Debug\net5.0\ref\Day04part02.dll

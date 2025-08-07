@@ -1,0 +1,15 @@
+D:\MohamedEmadMohamed\Day04Solution\Day04\bin\Debug\net5.0\Day04.exe
+D:\MohamedEmadMohamed\Day04Solution\Day04\bin\Debug\net5.0\Day04.deps.json
+D:\MohamedEmadMohamed\Day04Solution\Day04\bin\Debug\net5.0\Day04.runtimeconfig.json
+D:\MohamedEmadMohamed\Day04Solution\Day04\bin\Debug\net5.0\Day04.runtimeconfig.dev.json
+D:\MohamedEmadMohamed\Day04Solution\Day04\bin\Debug\net5.0\Day04.dll
+D:\MohamedEmadMohamed\Day04Solution\Day04\bin\Debug\net5.0\Day04.pdb
+D:\MohamedEmadMohamed\Day04Solution\Day04\obj\Debug\net5.0\Day04.GeneratedMSBuildEditorConfig.editorconfig
+D:\MohamedEmadMohamed\Day04Solution\Day04\obj\Debug\net5.0\Day04.AssemblyInfoInputs.cache
+D:\MohamedEmadMohamed\Day04Solution\Day04\obj\Debug\net5.0\Day04.AssemblyInfo.cs
+D:\MohamedEmadMohamed\Day04Solution\Day04\obj\Debug\net5.0\Day04.csproj.CoreCompileInputs.cache
+D:\MohamedEmadMohamed\Day04Solution\Day04\obj\Debug\net5.0\Day04.dll
+D:\MohamedEmadMohamed\Day04Solution\Day04\obj\Debug\net5.0\refint\Day04.dll
+D:\MohamedEmadMohamed\Day04Solution\Day04\obj\Debug\net5.0\Day04.pdb
+D:\MohamedEmadMohamed\Day04Solution\Day04\obj\Debug\net5.0\Day04.genruntimeconfig.cache
+D:\MohamedEmadMohamed\Day04Solution\Day04\obj\Debug\net5.0\ref\Day04.dll
